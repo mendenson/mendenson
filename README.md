@@ -1,72 +1,145 @@
-# 👋 Hi, I'm Mendenson Mota
+# Mendenson Mota
 
-🎯 Aspiring Cybersecurity Analyst transitioning from Software Development  
-🔐 Currently studying for CompTIA Security+  
-🧪 Hands-on labs with TryHackMe and building real-world security projects  
-📍 Based in Calgary, Canada  
+**Cybersecurity Solutions Student | Defensive Security | Network Security | DevSecOps**
 
----
+Calgary, Alberta, Canada
 
-## 🚀 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin)](https://www.linkedin.com/in/mendenson/)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?logo=github)](https://github.com/mendenson)
 
-I am transitioning my career into cybersecurity with a strong foundation in software development and problem-solving.
+## About Me
 
-Currently focused on:
-- Cybersecurity fundamentals (Security+)
-- Network security and threat analysis
-- Blue Team / SOC (Security Operations Center)
+I am a Cybersecurity Solutions diploma student at Bow Valley College in Calgary, Alberta, Canada, having completed my first academic term.
 
-I am building practical experience through labs, projects, and real-world simulations.
+My technical background includes programming, database engineering, data analytics, networking, and virtualization.
 
----
+I am developing practical cybersecurity skills through independent projects, hands-on laboratories, and secure software development. My primary interests include defensive security, network monitoring, security operations, infrastructure security, and security automation.
 
-## 🧠 What I'm Working On
+I am particularly interested in internship, co-op, and entry-level opportunities in cybersecurity and IT infrastructure.
 
-- 🔐 Cybersecurity Home Lab (Kali Linux + Windows)
-- 🔍 Network scanning and vulnerability analysis
-- 📊 Log analysis and threat detection
-- 🧪 TryHackMe labs and writeups
+## Featured Project — NetSentinel
 
----
+[NetSentinel](https://github.com/mendenson/netsentinel) is a Python-based defensive cybersecurity toolkit focused on network packet capture, structured metadata extraction, and network monitoring.
 
-## 🛠️ Skills & Tools
+**Current release: v0.1.0 — Packet Capture Foundation**
 
-### 💻 Technical Skills
-- Python, SQL, Basic C
-- Networking fundamentals (TCP/IP, DNS, Ports)
-- Linux & Windows environments
+[![NetSentinel CI](https://github.com/mendenson/netsentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mendenson/netsentinel/actions/workflows/ci.yml)
+![Tests](https://img.shields.io/badge/v0.1.0%20Tests-25%20passed-brightgreen)
+![Coverage](https://img.shields.io/badge/v0.1.0%20Coverage-98.58%25-brightgreen)
 
-### 🔐 Cybersecurity Tools (Learning & Using)
+### Implemented Capabilities
+
+- Configurable network packet capture using Scapy.
+- IPv4 and IPv6 metadata extraction.
+- Command-line interface and secure input validation.
+- Automated testing and code coverage analysis.
+- Continuous integration using GitHub Actions.
+- Dependency vulnerability auditing, static security analysis, and secret scanning.
+- Technical documentation and security assessment reporting.
+
+The v0.1.0 local assessment achieved 25 passing automated tests and 98.58% combined statement and branch coverage.
+
+**Project resources:**
+
+- [Source Code](https://github.com/mendenson/netsentinel)
+- [Latest Release](https://github.com/mendenson/netsentinel/releases/latest)
+- [Security Assessment](https://github.com/mendenson/netsentinel/blob/main/docs/security-assessment.md)
+
+**Next milestone:** v0.2.0 — Network Traffic Analysis.
+
+## Featured Projects
+
+| Project | Focus |
+|---|---|
+| [NetSentinel](https://github.com/mendenson/netsentinel) | Network monitoring, Python, secure development and DevSecOps |
+| [Cybersecurity Homelab](https://github.com/mendenson/cybersecurity-homelab) | Linux hardening, networking, SSH, firewall configuration and access control |
+| [SQL Data Exploration](https://github.com/mendenson/sql-data-exploration) | SQL queries, data aggregation and analytical reasoning |
+| [Data Cleaning with SQL](https://github.com/mendenson/data-cleaning-sql) | Data preparation and transformation |
+| [PrairieWeb 101](https://github.com/mendenson/prairieweb-101-mendenson) | Web development and academic project work |
+
+## Technical Skills
+
+### Cybersecurity and Networking
+
+- Network security and traffic analysis
+- TCP/IP, DNS, TCP, UDP and ICMP
+- VLANs and network segmentation
+- Linux hardening and access control
+- Vulnerability assessment fundamentals
+- Defensive security and SOC fundamentals
+
+### Programming and Data
+
+- Python
+- SQL
+- JavaScript
+- HTML and CSS
+- Database management
+- Data analysis
+
+### Operating Systems and Infrastructure
+
+- Linux
+- Windows
+- VMware Workstation
+- Oracle VirtualBox
+- Cisco Packet Tracer
+
+### Security and Development Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+
+- Scapy
 - Nmap
 - Wireshark
-- Burp Suite
-- Metasploit
-- TryHackMe Labs
+- pytest and pytest-cov
+- Bandit
+- pip-audit
+- Gitleaks
 
----
+## Education
 
-## 📂 Featured Projects (In Progress)
+**Bow Valley College — Calgary, Alberta, Canada**
 
-- 🔐 cybersecurity-home-lab → Building and documenting a personal cyber lab
-- 🔍 network-security-analysis → Network scanning and risk analysis
-- 📊 log-analysis-siem → Investigating logs and detecting suspicious activity
-- 🧪 tryhackme-writeups → Documenting cybersecurity labs and learning
+Diploma in Cybersecurity Solutions | 2026–Present
 
----
+Relevant studies:
 
-## 🎯 Goals
+- Networking fundamentals
+- Virtualization technologies
+- IT systems and infrastructure
+- Web scripting
 
-- Pass CompTIA Security+  
-- Land a Cybersecurity Internship  
-- Transition into a SOC Analyst role  
+### Professional Certificates
 
----
+- Google Data Analytics Professional Certificate
+- Meta Database Engineer Professional Certificate
 
-## 📫 Let's Connect
+## Current Learning and Development
 
-- [Linkedin](https://www.linkedin.com/in/mendenson/)
-- GitHub: You're already here 😄
+- Network traffic analysis and aggregation.
+- Rule-based threat detection.
+- Security Information and Event Management (SIEM).
+- Security automation using Python.
+- Infrastructure security and Linux administration.
+- Secure software development and DevSecOps.
 
----
+## Professional Interests
 
-💡 *Always learning. Always improving. Focused on becoming a cybersecurity professional.*
+- Security Operations Center (SOC)
+- Blue Team and Defensive Security
+- Network Security
+- IT Infrastructure Security
+- Identity and Access Management
+- Security Automation
+
+## Let's Connect
+
+I am interested in connecting with cybersecurity professionals, IT teams, and organizations offering opportunities to develop practical experience in the Canadian cybersecurity industry.
+
+[LinkedIn](https://www.linkedin.com/in/mendenson/) | [GitHub](https://github.com/mendenson)
