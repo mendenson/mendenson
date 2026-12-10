@@ -21,37 +21,62 @@ I am particularly interested in internship, co-op, and entry-level opportunities
 
 [NetSentinel](https://github.com/mendenson/netsentinel) is a Python-based defensive cybersecurity toolkit focused on network packet capture, structured metadata extraction, and network monitoring.
 
-**Current release: v0.1.0 — Packet Capture Foundation**
+## Featured Project — NetSentinel
 
+[NetSentinel](https://github.com/mendenson/netsentinel)
+is a modular Python-based defensive cybersecurity toolkit
+designed for network visibility, packet analysis, traffic
+monitoring, and foundational security operations workflows.
+
+**Current release: v0.2.0 — Traffic Analysis Engine**
+
+[![Release](https://img.shields.io/github/v/release/mendenson/netsentinel?label=Release)](https://github.com/mendenson/netsentinel/releases/latest)
 [![NetSentinel CI](https://github.com/mendenson/netsentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mendenson/netsentinel/actions/workflows/ci.yml)
-![Tests](https://img.shields.io/badge/v0.1.0%20Tests-25%20passed-brightgreen)
-![Coverage](https://img.shields.io/badge/v0.1.0%20Coverage-98.58%25-brightgreen)
+![Tests](https://img.shields.io/badge/v0.2.0%20Tests-98%20passed-brightgreen)
+![Coverage](https://img.shields.io/badge/v0.2.0%20Coverage-99.32%25-brightgreen)
 
 ### Implemented Capabilities
 
-- Configurable network packet capture using Scapy.
-- IPv4 and IPv6 metadata extraction.
-- Command-line interface and secure input validation.
-- Automated testing and code coverage analysis.
-- Continuous integration using GitHub Actions.
-- Dependency vulnerability auditing, static security analysis, and secret scanning.
-- Technical documentation and security assessment reporting.
+- Live network packet capture using Scapy.
+- IPv4 and basic IPv6 metadata extraction.
+- Protocol distribution and top talker analysis.
+- Directional network flow aggregation.
+- Time-window traffic analysis.
+- Traffic volume and packet size statistics.
+- Consolidated command-line reporting.
+- Privacy-focused metadata extraction.
+- Centralized capture resource protection.
+- Automated testing and continuous integration.
+- Dependency auditing, SAST, and secret scanning.
 
-The v0.1.0 local assessment achieved 25 passing automated tests and 98.58% combined statement and branch coverage.
+### Engineering and Security Metrics
 
-**Project resources:**
+| Metric | Result |
+|---|---|
+| Automated tests | 98 passed |
+| Combined code coverage | 99.32% |
+| Minimum CI coverage | 90% |
+| Bandit SAST findings | 0 |
+| Known vulnerabilities in audited dependencies | 0 reported |
+| Synthetic analysis throughput | ~412,450 records/s |
+
+Performance results represent a synthetic metadata
+processing benchmark, not live packet capture throughput.
+
+**Project Resources**
 
 - [Source Code](https://github.com/mendenson/netsentinel)
 - [Latest Release](https://github.com/mendenson/netsentinel/releases/latest)
-- [Security Assessment](https://github.com/mendenson/netsentinel/blob/main/docs/security-assessment.md)
+- [Security and Privacy Assessment](https://github.com/mendenson/netsentinel/blob/main/docs/security-assessment-v0.2.0.md)
+- [Performance Benchmark](https://github.com/mendenson/netsentinel/blob/main/docs/performance-benchmark.md)
 
-**Next milestone:** v0.2.0 — Network Traffic Analysis.
+**Next milestone:** v0.3.0 — Threat Detection Engine.
 
-## Featured Projects
+## Projects
 
 | Project | Focus |
 |---|---|
-| [NetSentinel](https://github.com/mendenson/netsentinel) | Network monitoring, Python, secure development and DevSecOps |
+| [NetSentinel](https://github.com/mendenson/netsentinel) | Network traffic analysis, flow aggregation, Python, privacy-by-design and DevSecOps |
 | [Cybersecurity Homelab](https://github.com/mendenson/cybersecurity-homelab) | Linux hardening, networking, SSH, firewall configuration and access control |
 | [SQL Data Exploration](https://github.com/mendenson/sql-data-exploration) | SQL queries, data aggregation and analytical reasoning |
 | [Data Cleaning with SQL](https://github.com/mendenson/data-cleaning-sql) | Data preparation and transformation |
