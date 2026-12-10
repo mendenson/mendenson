@@ -17,9 +17,7 @@ I am developing practical cybersecurity skills through independent projects, han
 
 I am particularly interested in internship, co-op, and entry-level opportunities in cybersecurity and IT infrastructure.
 
-## Featured Project — NetSentinel
 
-[NetSentinel](https://github.com/mendenson/netsentinel) is a Python-based defensive cybersecurity toolkit focused on network packet capture, structured metadata extraction, and network monitoring.
 
 ## Featured Project — NetSentinel
 
